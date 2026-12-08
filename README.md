@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Atsar, web developer" width="100%" />
 </p>
 
-Halo, aku **Atsar**. Aku bikin website dengan HTML, CSS, dan JavaScript, dan sekarang lagi masuk lebih dalam ke React dan Node.js.
+Halo, aku **Atsar**. Aku Membuat website dengan HTML, CSS, dan JavaScript, dan sekarang lagi masuk lebih dalam ke React dan Node.js.
 
 <br>
 
