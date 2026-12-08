@@ -1,1 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+  <style>
+    text { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; font-weight: 700; }
+    .wall { fill: none; stroke: #2f4bff; stroke-width: 3; animation: flash 12s steps(1) infinite; }
+    .wall2 { fill: none; stroke: #2f4bff; stroke-width: 1.5; opacity: .6; animation: flash 12s steps(1) infinite; }
 
+    .pac   { animation: pacx 12s linear infinite; }
+    .flip  { animation: flip 12s steps(1) infinite; }
+    .mouth { animation: chomp .4s steps(1) infinite; }
+    .gx    { animation: ghostx 12s linear infinite; }
+    .gN    { animation: gN 12s steps(1) infinite; }
+    .gS    { animation: gS 12s steps(1) infinite; }
+    .fa    { animation: fa .3s steps(1) infinite; }
+    .fb    { animation: fb .3s steps(1) infinite; }
+    .cover { transform-box: fill-box; transform-origin: 0 50%; animation: cover 12s linear infinite; }
+    .pellet{ animation: blink .5s steps(1) infinite; }
+    .ready { animation: ready 12s steps(1) infinite; }
+    .clear { animation: clear 12s steps(1) infinite; }
+    .pop   { animation: pop 12s steps(1) infinite; }
+    .sA { animation: sA 12s steps(1) infinite; }
+    .sB { animation: sB 12s steps(1) infinite; }
+    .sC { animation: sC 12s steps(1) infinite; }
+    .sD { animation: sD 12s steps(1) infinite; }
+    .sE { animation: sE 12s steps(1) infinite; }
+
+    @keyframes pacx {
+      0%, 6% { transform: translateX(60px); }
+      45%    { transform: translateX(820px); }
+      46%    { transform: translateX(820px); }
+      64%    { transform: translateX(560px); }
+      76%    { transform: translateX(430px); }
+      90%, 100% { transform: translateX(-60px); }
+    }
+    @keyframes flip  { 0% { transform: scaleX(1); } 45.5% { transform: scaleX(-1); } 100% { transform: scaleX(-1); } }
+    @keyframes chomp { 0% { transform: scaleY(1); } 33% { transform: scaleY(.5); } 66% { transform: scaleY(.06); } }
+    @keyframes ghostx {
+      0%, 6% { transform: translateX(-90px); }
+      45%    { transform: translateX(700px); }
+      46%    { transform: translateX(700px); }
+      64%, 100% { transform: translateX(560px); }
+    }
+    @keyframes gN { 0% { opacity: 1; } 45.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes gS { 0% { opacity: 0; } 45.5% { opacity: 1; } 64% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes fa { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes fb { 0% { opacity: 0; } 50% { opacity: 1; } }
+    @keyframes cover {
+      0%, 6% { transform: scaleX(.04); }
+      45%    { transform: scaleX(.987); }
+      46%, 100% { transform: scaleX(1.03); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes ready { 0% { opacity: 1; } 6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes clear { 0% { opacity: 0; } 78% { opacity: 1; } 99% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes pop   { 0% { opacity: 0; } 64% { opacity: 1; } 72% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes flash {
+      0%, 77% { stroke: #2f4bff; } 78% { stroke: #fff; } 81% { stroke: #2f4bff; }
+      84% { stroke: #fff; } 87% { stroke: #2f4bff; } 90% { stroke: #fff; } 93%, 100% {
