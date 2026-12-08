@@ -1,1 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 20px; }
+    .dim { fill: #7d8590; }
+    .acc { fill: #58a6ff; }
+    .txt { fill: #e6edf3; }
+    .grn { fill: #3fb950; }
+    .l { opacity: 0; animation: show .3s forwards; }
+    .l1 { animation-delay: .4s; }
+    .l2 { animation-delay: 1.2s; }
+    .l3 { animation-delay: 2s; }
+    .l4 { animation-delay: 2.8s; }
+    .l5 { animation-delay: 3.6s; }
+    .cur { animation: blink 1s steps(1) infinite; animation-delay: 3.6s; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
 
+  <rect x="1" y="1" width="898" height="268" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 48 H899" stroke="#30363d" stroke-width="2"/>
+  <circle cx="30" cy="25" r="7" fill="#ff5f56"/>
+  <circle cx="54" cy="25" r="7" fill="#ffbd2e"/>
+  <circle cx="78" cy="25" r="7" fill="#27c93f"/>
+  <text x="450" y="31" text-anchor="middle" class="dim" style="font-size:14px">atsar@kholilur-dev: ~</text>
+
+  <g class="l l1"><text x="36" y="95"><tspan class="grn">$</tspan><tspan class="txt"> whoami</tspan></text></g>
+  <g class="l l2"><text x="36" y="125"><tspan class="acc">atsar</tspan><tspan class="dim"> — web developer</tspan></text></g>
+
+  <g class="l l3"><text x="36" y="170"><tspan class="grn">$</tspan><tspan class="txt"> cat focus.txt</tspan></text></g>
+  <g class="l l4"><text x="36" y="200"><tspan class="txt">fast pages, clean UI, code that makes sense</tspan></text></g>
+
+  <g class="l l5"><text x="36" y="245"><tspan class="grn">$</tspan><tspan class="txt"> </tspan><tspan class="cur acc">▌</tspan></text></g>
+</svg>
