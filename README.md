@@ -35,5 +35,7 @@ Halo, aku **Atsar**. Aku bikin website dengan HTML, CSS, dan JavaScript, dan sek
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,tailwind,mysql,git&theme=dark" alt="Tech stack" />
 
 <br>
-
+<p align="center">
+  <img src="assets/arcade.svg" alt="Atsar eats bugs, arcade style" width="100%" />
+</p>
 **Kontak:** [lilsbawean@gmail.com](mailto:lilsbawean@gmail.com) · [Instagram](https://instagram.com/abir._rhl)
