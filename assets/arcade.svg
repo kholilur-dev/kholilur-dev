@@ -54,4 +54,102 @@
     @keyframes pop   { 0% { opacity: 0; } 64% { opacity: 1; } 72% { opacity: 0; } 100% { opacity: 0; } }
     @keyframes flash {
       0%, 77% { stroke: #2f4bff; } 78% { stroke: #fff; } 81% { stroke: #2f4bff; }
-      84% { stroke: #fff; } 87% { stroke: #2f4bff; } 90% { stroke: #fff; } 93%, 100% {
+      84% { stroke: #fff; } 87% { stroke: #2f4bff; } 90% { stroke: #fff; } 93%, 100% { stroke: #2f4bff; }
+    }
+    @keyframes sA { 0% { opacity: 1; } 16% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes sB { 0% { opacity: 0; } 16% { opacity: 1; } 32% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes sC { 0% { opacity: 0; } 32% { opacity: 1; } 45% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes sD { 0% { opacity: 0; } 45% { opacity: 1; } 64% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes sE { 0% { opacity: 0; } 64% { opacity: 1; } 100% { opacity: 1; } }
+  </style>
+
+  <defs>
+    <path id="bodyA" d="M-16 16 V-2 A16 16 0 0 1 16 -2 V16 L10.7 10.7 L5.3 16 L0 10.7 L-5.3 16 L-10.7 10.7 Z"/>
+    <path id="bodyB" d="M-16 14 V-2 A16 16 0 0 1 16 -2 V14 L10.7 16 L5.3 11 L0 16 L-5.3 11 L-10.7 16 L-16 11 Z"/>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".28"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="330" rx="16" fill="#000"/>
+
+  <!-- HUD -->
+  <text x="50" y="28" font-size="16" fill="#fff">1UP</text>
+  <g font-size="20" fill="#fff">
+    <text class="sA" x="50" y="52">00</text>
+    <text class="sB" x="50" y="52">40</text>
+    <text class="sC" x="50" y="52">120</text>
+    <text class="sD" x="50" y="52">230</text>
+    <text class="sE" x="50" y="52">430</text>
+  </g>
+  <text x="450" y="28" font-size="16" fill="#fff" text-anchor="middle">HIGH SCORE</text>
+  <text x="450" y="52" font-size="20" fill="#fff" text-anchor="middle">99999</text>
+
+  <!-- maze -->
+  <rect class="wall"  x="70" y="75"  width="760" height="55" rx="16"/>
+  <rect class="wall2" x="77" y="82"  width="746" height="41" rx="11"/>
+  <rect class="wall"  x="70" y="210" width="760" height="55" rx="16"/>
+  <rect class="wall2" x="77" y="217" width="746" height="41" rx="11"/>
+
+  <!-- skills in the wall -->
+  <g font-size="15" fill="#5b73ff" text-anchor="middle">
+    <text x="150" y="243">HTML</text>
+    <text x="300" y="243">CSS</text>
+    <text x="450" y="243">JAVASCRIPT</text>
+    <text x="600" y="243">REACT</text>
+    <text x="750" y="243">NODE.JS</text>
+  </g>
+
+  <!-- dots -->
+  <g fill="#ffb8ae">
+    <circle cx="100" cy="170" r="3"/><circle cx="140" cy="170" r="3"/><circle cx="180" cy="170" r="3"/>
+    <circle cx="220" cy="170" r="3"/><circle cx="260" cy="170" r="3"/><circle cx="300" cy="170" r="3"/>
+    <circle cx="340" cy="170" r="3"/><circle cx="380" cy="170" r="3"/><circle cx="420" cy="170" r="3"/>
+    <circle cx="460" cy="170" r="3"/><circle cx="500" cy="170" r="3"/><circle cx="540" cy="170" r="3"/>
+    <circle cx="580" cy="170" r="3"/><circle cx="620" cy="170" r="3"/><circle cx="660" cy="170" r="3"/>
+    <circle cx="700" cy="170" r="3"/><circle cx="740" cy="170" r="3"/><circle cx="780" cy="170" r="3"/>
+    <circle class="pellet" cx="820" cy="170" r="8"/>
+  </g>
+  <rect class="cover" x="20" y="148" width="810" height="44" fill="#000"/>
+
+  <!-- ghost: BUG -->
+  <g transform="translate(0,170)"><g class="gx"><g transform="scale(1.1)">
+    <g class="gN">
+      <g fill="#ff3b30"><use href="#bodyA" class="fa"/><use href="#bodyB" class="fb"/></g>
+      <ellipse cx="-6" cy="-3" rx="4.5" ry="6" fill="#fff"/>
+      <ellipse cx="6"  cy="-3" rx="4.5" ry="6" fill="#fff"/>
+      <circle cx="-3" cy="-3" r="2.6" fill="#1a2cff"/>
+      <circle cx="9"  cy="-3" r="2.6" fill="#1a2cff"/>
+    </g>
+    <g class="gS">
+      <g fill="#2121de"><use href="#bodyA" class="fa"/><use href="#bodyB" class="fb"/></g>
+      <rect x="-8" y="-7" width="4" height="4" fill="#ffb8a0"/>
+      <rect x="4"  y="-7" width="4" height="4" fill="#ffb8a0"/>
+      <polyline points="-9,6 -6,3 -3,6 0,3 3,6 6,3 9,6" fill="none" stroke="#ffb8a0" stroke-width="2"/>
+    </g>
+  </g></g></g>
+
+  <!-- chomper -->
+  <g transform="translate(0,170)"><g class="pac"><g class="flip">
+    <circle r="18" fill="#ffd400"/>
+    <polygon class="mouth" points="0,0 26,-18 26,18" fill="#000"/>
+  </g></g></g>
+
+  <text class="pop" x="560" y="145" font-size="16" fill="#00e5ff" text-anchor="middle">200</text>
+
+  <!-- messages -->
+  <text class="ready" x="450" y="306" font-size="22" fill="#ffd400" text-anchor="middle">READY!</text>
+  <text class="clear" x="450" y="306" font-size="22" fill="#ffd400" text-anchor="middle">ALL BUGS CLEARED</text>
+
+  <!-- lives -->
+  <g transform="translate(50,304)">
+    <circle r="9" fill="#ffd400"/><polygon points="0,0 12,-8 12,8" fill="#000"/>
+  </g>
+  <g transform="translate(78,304)">
+    <circle r="9" fill="#ffd400"/><polygon points="0,0 12,-8 12,8" fill="#000"/>
+  </g>
+
+  <!-- CRT -->
+  <rect width="900" height="330" rx="16" fill="url(#scan)"/>
+  <rect x="1.5" y="1.5" width="897" height="327" rx="16" fill="none" stroke="#1b1f4a" stroke-width="3"/>
+</svg>
