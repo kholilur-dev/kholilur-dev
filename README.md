@@ -1,16 +1,39 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Atsar, web developer" width="100%" />
+</p>
 
-<!--
-**kholilur-dev/kholilur-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Halo, aku **Atsar**. Aku bikin website dengan HTML, CSS, dan JavaScript, dan sekarang lagi masuk lebih dalam ke React dan Node.js.
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Sekarang**
+
+- Belajar: React, Node.js
+- Cari feedback: performa dan UI/UX
+
+</td>
+<td valign="top" width="50%">
+
+**Ngobrol soal**
+
+- HTML, CSS, JavaScript
+- Kolaborasi open source dan side project
+- Kopi ☕
+
+</td>
+</tr>
+</table>
+
+<br>
+
+**Stack**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,tailwind,mysql,git&theme=dark" alt="Tech stack" />
+
+<br>
+
+**Kontak:** [lilsbawean@gmail.com](mailto:lilsbawean@gmail.com) · [Instagram](https://instagram.com/abir._rhl)
