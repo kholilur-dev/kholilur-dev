@@ -38,4 +38,10 @@ Halo, aku **Atsar**. Aku bikin website dengan HTML, CSS, dan JavaScript, dan sek
 <p align="center">
   <img src="assets/arcade.svg" alt="Atsar eats bugs, arcade style" width="100%" />
 </p>
-**Kontak:** [lilsbawean@gmail.com](mailto:lilsbawean@gmail.com) · [Instagram](https://instagram.com/abir._rhl)
+
+### High scores
+
+
+### Contact Me
+
+[lilsbawean@gmail.com](mailto:lilsbawean@gmail.com) · [Instagram](https://instagram.com/abir._rhl)
