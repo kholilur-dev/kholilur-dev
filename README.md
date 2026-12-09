@@ -39,8 +39,6 @@ Halo, aku **Atsar**. Aku Membuat website dengan HTML, CSS, dan JavaScript, dan s
   <img src="assets/arcade.svg" alt="Atsar eats bugs, arcade style" width="100%" />
 </p>
 
-### High scores
-
 
 ### Contact Me
 
